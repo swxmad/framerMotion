@@ -1,0 +1,18 @@
+.headerr{
+    background-color: rgba(32, 85, 41, 0.03);
+    padding-left: 23%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.all{
+    font-family: 'Instrument Serif';
+    font-size: 56px;
+    color: #205529;
+}
+
+.ex{
+    font-family: 'Pontano Sans';
+    font-size: 14px;
+    color: #205529;
+}

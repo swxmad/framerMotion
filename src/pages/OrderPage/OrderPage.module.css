@@ -1,0 +1,28 @@
+h1{
+    font-family: 'Instrument Serif';
+    font-size: 30px;
+    color: #205529;
+}
+
+.vse{
+    width: 1280px;
+    margin: 0 auto;
+}
+
+button{
+    background-color: #205529;
+    color: #FAF2E6;
+    width: 140px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Pontano Sans';
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.products_grid{
+    display: flex;
+    flex-wrap: wrap;
+    width: 1280px;
+}
